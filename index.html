@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phonics World by Rajani — playful phonics lessons, reading practice and teacher courses.">
+  <title>Phonics World by Rajani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Phonics World by Rajani home">
+      <span class="brand-mark">Aa</span>
+      <span>Phonics <b>World</b><small>by Rajani</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#learn">Learn</a><a href="#practice">Practice</a><a href="#courses">Courses</a><a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#courses">Explore courses</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">PLAY • PRACTISE • PROGRESS</span>
+        <h1>Big reading skills<br><em>start with little sounds.</em></h1>
+        <p>A happy place for children to discover letter sounds, blend words and become confident readers — with guidance for teachers too.</p>
+        <div class="hero-actions"><a class="button primary" href="#learn">Start learning</a><a class="button secondary" href="#courses">View courses</a></div>
+        <div class="hero-note">Designed with care by <strong>Rajani</strong> · Phonics educator</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of alphabet learning">
+        <div class="sun"></div><div class="letter letter-a">a</div><div class="letter letter-b">b</div><div class="letter letter-c">c</div>
+        <div class="book"><span>ABC</span><small>READ &amp; GROW</small></div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading"><span class="eyebrow">YOUR LEARNING PATH</span><h2>One sound at a time.</h2><p>Build strong foundations and move forward at your own pace.</p></div>
+      <div class="level-grid">
+        <article class="level-card peach"><span class="level-number">01</span><div class="level-icon">🔤</div><h3>Letter sounds</h3><p>Meet the alphabet and learn the sounds letters make.</p><a href="#practice">Explore sounds →</a></article>
+        <article class="level-card mint"><span class="level-number">02</span><div class="level-icon">🧩</div><h3>Blending</h3><p>Put sounds together to read simple words.</p><a href="#practice">Try blending →</a></article>
+        <article class="level-card lilac"><span class="level-number">03</span><div class="level-icon">💬</div><h3>Digraphs</h3><p>Discover letter teams such as sh, ch and th.</p><a href="#practice">Learn letter teams →</a></article>
+        <article class="level-card butter"><span class="level-number">04</span><div class="level-icon">📖</div><h3>Reading</h3><p>Grow fluency and confidence with reading practice.</p><a href="#practice">Read with me →</a></article>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practice">
+      <div class="practice-intro"><span class="eyebrow">LET'S TRY IT</span><h2>Sound of the day</h2><p>Tap the letter to hear its sound. Then say it aloud!</p></div>
+      <div class="sound-card">
+        <div class="sound-letter" id="soundLetter">s</div>
+        <div class="sound-info"><span class="sound-label">LETTER SOUND</span><h3 id="soundWord">/s/ as in sun</h3><p id="soundHint">Stretch the sound gently: sssss.</p><button class="button primary" id="hearSound">🔊 Hear the sound</button></div>
+        <div class="sound-controls"><button id="prevSound" aria-label="Previous sound">←</button><span id="soundCount">1 / 6</span><button id="nextSound" aria-label="Next sound">→</button></div>
+      </div>
+      <div class="mini-activity"><div><span class="eyebrow">QUICK CHALLENGE</span><h3>Which word starts with /s/?</h3></div><div class="choices" id="choices"><button data-answer="no">🐟 fish</button><button data-answer="yes">☀️ sun</button><button data-answer="no">🐈 cat</button></div><p id="quizFeedback" aria-live="polite"></p></div>
+    </section>
+
+    <section class="section courses" id="courses">
+      <div class="section-heading"><span class="eyebrow">LEARN WITH US</span><h2>Free practice. Deeper learning.</h2><p>Explore free activities or join a guided programme.</p></div>
+      <div class="course-grid">
+        <article class="course-card free-card"><span class="tag">START HERE</span><h3>Free learning library</h3><p>Try sound activities, blending games and printable practice ideas.</p><ul><li>Letter-sound practice</li><li>Beginner word blending</li><li>Learning tips for parents</li></ul><a class="button secondary" href="#practice">Explore free activities</a></article>
+        <article class="course-card paid-card"><span class="tag">GUIDED PROGRAMMES</span><h3>Courses for children &amp; teachers</h3><p>Structured learning with teaching support and guided practice.</p><ul><li>Children's phonics and reading</li><li>Teacher phonics training</li><li>Course details and enrolment support</li></ul><a class="button primary" href="mailto:hello@phonicsworldbyrajani.com?subject=Phonics%20course%20enquiry">Enquire about courses</a><small>Course fees, schedule and certification details are shared after enquiry.</small></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-badge">R</div><div><span class="eyebrow">MEET YOUR EDUCATOR</span><h2>Hello, I'm Rajani.</h2><p>I’m an early-years educator and phonics trainer who believes children learn best when lessons are joyful, clear and full of meaningful practice. This space brings together learning resources for children and practical support for teachers.</p><a class="text-link" href="mailto:hello@phonicsworldbyrajani.com?subject=Hello%20Rajani">Get in touch →</a></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">Aa</span><span>Phonics <b>World</b><small>by Rajani</small></span></a><p>Little sounds. Lifelong confidence.</p><small>© <span id="year"></span> Phonics World by Rajani</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
