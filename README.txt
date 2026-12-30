@@ -1,22 +1,7 @@
-PHONICS WORLD BY RAJANI — STARTER WEBSITE
+PHONICS WORLD BY RAJANI — CURRICULUM STARTER
+Upload index.html, style.css, script.js and worksheets.html to the ROOT of your GitHub repository, replacing the older files.
 
-Files:
-- index.html: homepage content and sections
-- style.css: responsive design and styling
-- script.js: sound carousel, browser speech, and mini quiz
+AUDIO: No official Jolly Phonics recordings are included. The sound buttons are placeholders and clearly disclose that audio is missing. Add only phoneme recordings you own or are licensed to use, and have the pronunciation reviewed. Do not present unofficial audio as official Jolly Phonics audio.
 
-Preview:
-Open index.html in a web browser.
-
-Publish with GitHub Pages:
-1. Sign in to GitHub and create a new public repository (for example: phonics-world-by-rajani).
-2. Upload index.html, style.css and script.js to the repository root.
-3. Open Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select main and /(root), then Save.
-6. After GitHub publishes it, your site URL will appear in the Pages section.
-
-Before sharing publicly:
-- Replace the sample contact email hello@phonicsworldbyrajani.com with your real email.
-- Add your confirmed course fees, schedules and enrolment details.
-- This starter site does not collect payments or student information.
+The site contains all seven 42-sound groups, a Group 1 sequence with word building, sight/tricky words, sentence reading, first/last sound activities and a Group 1 printable worksheet pack. Groups 2–7 have starter word/sight-word/sentence and sound-identification content that should be reviewed and expanded by a phonics educator before public release. Some sight words/sentences include tricky spellings not yet taught; introduce them explicitly as tricky words.
+GitHub Pages should be set to main / (root).
